@@ -1,0 +1,3 @@
+# Upload this file to the ROOT of your GitHub Pages website (same domain as your Developer Website in Play Console / App Store)
+# Replace pub-0000000000000000 with your friend's real Google AdMob Publisher ID from AdMob -> Settings -> Account Information
+google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
